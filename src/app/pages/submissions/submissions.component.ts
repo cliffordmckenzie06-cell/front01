@@ -42,7 +42,7 @@ export class SubmissionsComponent implements OnInit {
   readonly authService = inject(AuthService);
 
   private readonly apiUrl =
-    'https://backend-production-dbbfc.up.railway.app/api/Verifications';
+    'https://backend01-production-2a9d322c.up.railway.app/api/Verifications';
 
   submissions: Submission[] = [];
   filteredSubmissions: Submission[] = [];
